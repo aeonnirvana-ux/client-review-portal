@@ -1,0 +1,23 @@
+{
+  "name": "AEON NIRVANA™ · Client Review Portal",
+  "short_name": "AEON Review Portal",
+  "description": "AEON NIRVANA™ Client Discovery, HRIS Requirements Review, Company Tree RBAC Studio & PDF Studio",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F5F5F7",
+  "theme_color": "#0F172A",
+  "icons": [
+    {
+      "src": "/aeon-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/aeon-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
